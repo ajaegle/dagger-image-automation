@@ -1,0 +1,19 @@
+{
+  "name": "image-automation",
+  "engineVersion": "v0.20.1",
+  "sdk": {
+    "source": "python"
+  },
+  "dependencies": [
+    {
+      "name": "envupdate",
+      "source": "github.com/ajaegle/daggerverse/envupdate@main",
+      "pin": "e5837a01801532d8d3f814cf5c867b609530974c"
+    },
+    {
+      "name": "gitclient",
+      "source": "github.com/ajaegle/daggerverse/gitclient@main",
+      "pin": "e5837a01801532d8d3f814cf5c867b609530974c"
+    }
+  ]
+}
