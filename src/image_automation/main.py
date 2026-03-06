@@ -26,7 +26,7 @@ def _validate_non_empty(name: str, value: str) -> None:
 @object_type
 class ImageAutomation:
     @function
-    async def update_env_and_push(
+    async def apply(
         self,
         repo_url: Annotated[
             str,
